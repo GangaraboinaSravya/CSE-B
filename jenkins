@@ -24,4 +24,4 @@ pipeline {
             echo 'BUILD FAILED'
         }
     }
-}
+}git
